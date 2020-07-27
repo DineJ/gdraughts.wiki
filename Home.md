@@ -10,14 +10,14 @@ It is aimed mainly at Linux users but should work on other systems too.
 This project aims is to be able to play with all the rules. The main problem is that nobody has a version for each way to play this game. I created a checkers game to answer at that.
 
 # Basics rules:
-![Tool_bar](https://github.com/DineJ/gdraughts/blob/master/Doc/tool_bar.png) <br>
+
 - Pawns can only move and eat forward
 - When a pawn moves to the last row, it becomes a queen
 - Pawns can move only one square at a time
-- Whites are always first 
-Opening the application:
+- Whites are always first
 
-
+# Opening the application:
+![Tool_bar](https://github.com/DineJ/gdraughts/blob/master/Doc/tool_bar.png) <br>
 
 - A dialog box appears, it allows to load your previous game, if a
 save exists
@@ -55,6 +55,10 @@ This dialog box offers many choices:
 
 # Bord game:
 ![Bord_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
+For play a move, it's necessary to click on your pawn that you want to move (its square turns red),after that you have to click on the square where you want to go. If at your first click, the square don't turns red, it's because your move is not allowed.
+![Red_Square](https://github.com/DineJ/gdraughts/blob/master/Doc/red_square.png)<br>
+When a move is compulsory, all the pawns that can move have their squares that are colored green.
+![Green_Square](https://github.com/DineJ/gdraughts/blob/master/Doc/green_square.png)<br>
 On the right of the checker game, you can see messages appear each time a movement is made. It is the Manoury rating that allows you to redo a game with this list of moves.
 Black moves are always marked in parentheses, the message is made up of 3 parts:
 - part 1, the starting square
