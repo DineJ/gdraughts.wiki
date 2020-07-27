@@ -1,0 +1,69 @@
+Gdraughts - Dine JRIDI
+
+
+# Description:
+
+Gdraughts is a checkers game program written in python3/GTK3. It is licensed under the GPL (see the file named License)
+
+It is aimed mainly at Linux users but should work on other systems too.
+
+This project aims is to be able to play with all the rules. The main problem is that nobody has a version for each way to play this game. I created a checkers game to answer at that.
+
+# Basics rules:
+![Tool_bar](https://github.com/DineJ/gdraughts/blob/master/Doc/tool_bar.png) <br>
+- Pawns can only move and eat forward
+- When a pawn moves to the last row, it becomes a queen
+- Pawns can move only one square at a time
+- Whites are always first 
+Opening the application:
+
+
+
+- A dialog box appears, it allows to load your previous game, if a
+save exists
+- The button “Close ”, closes the application and save the current game
+- The buttons “New game” and “Settings” allow you to configure options
+- The button “Help” opens a text to help users
+
+# “New game”:
+![New_game](https://github.com/DineJ/gdraughts/blob/master/Doc/new_game.png)<br>
+This dialog box offers many choices:
+- Level of difficulty
+- Who starts the game
+- Rules depending on the country:
+1. Netherlands, the size of a row is 10, white squares are the squares used, pawn is not in the lower right corner, captures are compulsory, pawns can eat back, pawns can eat a queen, the queen can travel long distances, pawns cannot promote in a roundup
+1. France, the size of a row is 10, white squares are the squares used, pawn is not in the lower right corner, captures are compulsory, pawns can eat back, pawns can eat a queen, the queen can travel long distances, pawns cannot promote in a roundup
+1. Spain, the size of a row is 8, white squares are the squares used, the pawn is in the lower right corner, captures are compulsory, pawns cannot eat back, pawns can eat a queen , the queen can travel long, pawns cannot promote during a roundup
+1. Italy, the size of a row is 8, black squares are the squares used, pawn is in the lower right corner, captures are compulsory, pawns cannot eat back, pawns cannot eat a queen, a queen can travel long, pawns can promote in a roundup
+1. England, the size of a row is 8, black squares are the squares used, pawn is not in the lower right corner, captures are compulsory, pawns cannot eat back, pawns can eat a queen, the queen moves only one space, pawns cannot promote during a roundup
+
+# “Settings”:
+![Settings](https://github.com/DineJ/gdraughts/blob/master/Doc/settings.png)<br>
+This dialog box offers many choices:
+- Level of difficulty
+- Who starts the game
+- The possibilities to play checkers by composing the rules you want, if your country is not listed in the "New game" dialog box:
+1. How many squares do you want per row?
+1. Which squares you want to play on?
+1. Does your pawn have to be in the lower right corner?
+1. Captures are compulsory?
+1. Can pawns capture back?
+1. Are pawns allowed to eat a queen?
+1. Does a queen have to move a single space?
+1. Can pawns promote during a roundup?
+
+
+# Bord game:
+![Bord_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
+On the right of the checker game, you can see messages appear each time a movement is made. It is the Manoury rating that allows you to redo a game with this list of moves.
+Black moves are always marked in parentheses, the message is made up of 3 parts:
+- part 1, the starting square
+- part 2, the information of the move
+- part 3, the finishing square
+
+For part 1 and part 3, the notation is as follows. Note the boxes 1 by 1 starting with the black side and only on the active boxes. Here is a link with photos to explain in more detail.
+http://www.ffjd.fr/Web/index.php?page=notation
+
+For part 2, there are 2 things. An "-" which signifies a movement or an "x" which signifies that someone has just eaten.
+
+When someone wins, at the end of the message appears a "+", which means the move that wins the game
