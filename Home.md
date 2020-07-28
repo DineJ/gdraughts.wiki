@@ -7,7 +7,7 @@ Gdraughts is a checkers game program written in python3/GTK3. It is licensed und
 
 It is aimed mainly at Linux users but should work on other systems too.
 
-This project aims is to be able to play with all the rules. The main problem is that nobody has a version for each way to play this game. I created a checkers game to answer at that.
+This project aims is to be able to play with every different rules. The main problem is that nobody has a version for each way to play this game. I created a checkers game to answer that.
 <br>
 <br>
 # Basics rules:
@@ -53,11 +53,11 @@ This dialog box offers many choices:
 This dialog is only there to guide and assist users.
 # Bord game:
 ![Bord_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
-For play a move, it's necessary to click on your pawn that you want to move (its square turns red),after that you have to click on the square where you want to go. If at your first click, the square don't turns red, it's because your move is not allowed.
+To play a move, you have to click on your pawn that you want to move (its square turns red), after that you have to click on the square where you want to go. If on your first click, the square doesn't turns red, it's because your move is not allowed.
 ![Red_Square](https://github.com/DineJ/gdraughts/blob/master/Doc/red_square.png)<br>
 <br>
 <br>
-When a move is compulsory, all the pawns that can move have their squares that are colored green.
+When a move is compulsory, all the pawns that can move have their squares that turn green.
 ![Green_Square](https://github.com/DineJ/gdraughts/blob/master/Doc/green_square.png)<br>
 <br>
 <br>
@@ -70,7 +70,7 @@ Above the game board, messages are displayed to guide you through the game.
 ![Message3](https://github.com/DineJ/gdraughts/blob/master/Doc/message_3.png)
 # Historical:
 ![Historical](https://github.com/DineJ/gdraughts/blob/master/Doc/historical.png)<br>
-This part is used for players who know the Manoury notation which allows you to redo and analyze the games later. On the right of the checker game, you can see messages appear each time a movement is make. It is the Manoury rating that allows you to redo a game with this list of moves. Black moves are always marked in parentheses, the message is made up of 3 parts:
+This part is used for players who know the Manoury notation. It allows you to redo and analyze games later. On the right of the checkers game, you can see messages appear each time a move is made. It is the Manoury notation that allows you to redo a game with this list of moves. The black moves are always indicated in parentheses, the message is composed of 3 parts:
 - part 1, the starting square
 - part 2, the information of the move
 - part 3, the finishing square
