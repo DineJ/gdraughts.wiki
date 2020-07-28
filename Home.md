@@ -3,7 +3,7 @@ Gdraughts - Dine JRIDI (dinejridi@gmail.com)
 
 # Description:
 
-Gdraughts is a checkers game program written in python3/GTK3. It is licensed under the GPL version 3 or later(see the file named License)
+Gdraughts is a checkers game program written in python3/GTK3. It is licensed under the GPL version 3 or later (see the file named License)
 
 It is aimed mainly at Linux users but should work on other systems too.
 
