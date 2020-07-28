@@ -51,8 +51,8 @@ This dialog box offers many choices:
 # Help:
 ![Help](https://github.com/DineJ/gdraughts/blob/master/Doc/help.png)<br>
 This dialog is only there to guide and assist users.
-# Bord game:
-![Bord_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
+# Board game:
+![Board_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
 To play a move, you have to click on your pawn that you want to move (its square turns red), after that you have to click on the square where you want to go. If on your first click, the square doesn't turns red, it's because your move is not allowed.
 ![Red_Square](https://github.com/DineJ/gdraughts/blob/master/Doc/red_square.png)<br>
 <br>
