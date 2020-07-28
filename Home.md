@@ -48,6 +48,9 @@ This dialog box offers many choices:
 1. Are pawns allowed to eat a queen?
 1. Does a queen have to move a single space?
 1. Can pawns promote during a roundup?
+# Help:
+![Help](https://github.com/DineJ/gdraughts/blob/master/Doc/help.png)<br>
+This dialog is only there to guide and assist users.
 # Bord game:
 ![Bord_Game](https://github.com/DineJ/gdraughts/blob/master/Doc/bord_game.png)<br>
 For play a move, it's necessary to click on your pawn that you want to move (its square turns red),after that you have to click on the square where you want to go. If at your first click, the square don't turns red, it's because your move is not allowed.
@@ -67,7 +70,7 @@ Above the game board, messages are displayed to guide you through the game.
 ![Message3](https://github.com/DineJ/gdraughts/blob/master/Doc/message_3.png)
 # Historical:
 ![Historical](https://github.com/DineJ/gdraughts/blob/master/Doc/historical.png)<br>
-On the right of the checker game, you can see messages appear each time a movement is make. It is the Manoury rating that allows you to redo a game with this list of moves. Black moves are always marked in parentheses, the message is made up of 3 parts:
+This part is used for players who know the Manoury notation which allows you to redo and analyze the games later. On the right of the checker game, you can see messages appear each time a movement is make. It is the Manoury rating that allows you to redo a game with this list of moves. Black moves are always marked in parentheses, the message is made up of 3 parts:
 - part 1, the starting square
 - part 2, the information of the move
 - part 3, the finishing square
